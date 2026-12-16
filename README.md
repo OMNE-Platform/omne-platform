@@ -9,7 +9,7 @@ It is built by [OMNE Venture Builder](https://omne.ventures), a founder-side fun
 - Documentation: https://omne.ventures/docs/platform/README.md
 - Guides for founders: https://omne.ventures/blog/index.md
 
-> This repository contains the product description and screenshots only. The screenshots use a fictional demo startup, "Nimbus Pay". No real company, investor or personal data is shown.
+> This repository contains the product description, screenshots and a mirror of the user documentation. The primary version is on https://omne.ventures/docs/platform/README.md. The screenshots use a fictional demo startup, "Nimbus Pay". No real company, investor or personal data is shown.
 
 ![Dashboard with scores, next steps and investor interest](docs/images/dashboard.png)
 
@@ -56,11 +56,11 @@ Step-by-step guides: [How to get started with OMNE Platform](https://omne.ventur
 ## Documentation
 
 - [Platform documentation](https://omne.ventures/docs/platform/README.md)
-- [Scorecards](https://omne.ventures/docs/platform/scorecards.md)
-- [Data Room](https://omne.ventures/docs/platform/data-room.md)
-- [Share links and NDA](https://omne.ventures/docs/platform/share-links.md)
-- [Investor interest](https://omne.ventures/docs/platform/investor-interest.md)
-- [FAQ](https://omne.ventures/docs/platform/faq.md)
+- [Scorecards](docs/platform/scorecards.md)
+- [Data Room](docs/platform/data-room.md)
+- [Share links and NDA](docs/platform/share-links.md)
+- [Investor interest](docs/platform/investor-interest.md)
+- [FAQ](docs/platform/faq.md)
 
 ## About OMNE
 
