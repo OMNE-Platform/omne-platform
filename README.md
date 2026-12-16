@@ -1,5 +1,7 @@
 # OMNE Platform
 
+![OMNE Platform: scorecard, data room and investor links for founders, in one place](docs/images/hero.gif)
+
 **OMNE Platform is a free workspace where Pre-Seed and Seed founders score their startup, build a structured Data Room, share it with investors through controlled links, and track progress before and during a raise.**
 
 It is built by [OMNE Venture Builder](https://omne.ventures), a founder-side fundraising advisory.
